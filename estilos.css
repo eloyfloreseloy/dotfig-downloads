@@ -1,0 +1,86 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #18171a;
+  color: #f6edea;
+  --texto-secundario: #c7b6b4;
+  --borde: #51464a;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 50% 0%, #312224, transparent 70%);
+}
+
+.contenedor {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  padding: clamp(1rem, 5vw, 3rem);
+}
+
+.descarga {
+  width: min(100%, 46rem);
+  padding: clamp(2rem, 7vw, 5rem) clamp(1rem, 5vw, 3.5rem);
+  border: 1px solid var(--borde);
+  border-radius: 1.25rem;
+  background: #232124;
+  box-shadow: 0 1.5rem 4rem #0e0d1059;
+  text-align: center;
+}
+
+.isotipo {
+  display: block;
+  margin: 0 auto 0.625rem;
+  width: clamp(4.75rem, 13vw, 6rem);
+  height: auto;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3rem, 10vw, 5rem);
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+}
+
+.descripcion {
+  max-width: 32rem;
+  margin: 1.25rem auto 0;
+  color: var(--texto-secundario);
+  font-size: clamp(1.0625rem, 2.8vw, 1.25rem);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.acciones { margin-top: 2rem; }
+
+.boton {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0.875rem clamp(1rem, 4vw, 1.75rem);
+  border-radius: 0.55rem;
+  background: #ac3e31;
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.45;
+  text-decoration: none;
+}
+
+.boton:hover { background: #b94334; }
+
+.boton:focus-visible {
+  outline: 3px solid #fcc975;
+  outline-offset: 4px;
+}
+
+#requisitos {
+  color: var(--texto-secundario);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+#requisitos { margin: 0.875rem 0 0; }
